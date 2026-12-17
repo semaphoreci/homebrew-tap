@@ -5,20 +5,20 @@
 class Agent < Formula
   desc "Semaphore 2.0 agent."
   homepage "https://semaphoreci.com"
-  version "2.7.1"
+  version "2.8.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/semaphoreci/agent/releases/download/v2.7.1/agent_Darwin_x86_64.tar.gz"
-      sha256 "c03bdc1f8de9bab0f4c239119116137b98b0a5010f8f840eef412c322c5f7c1c"
+      url "https://github.com/semaphoreci/agent/releases/download/v2.8.0/agent_Darwin_x86_64.tar.gz"
+      sha256 "5e1b6d0ebd95ecd8a7afac1fd443725e2b0298eebe1fb0ed4a0b65726c66ef88"
 
       define_method(:install) do
         bin.install "agent"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/semaphoreci/agent/releases/download/v2.7.1/agent_Darwin_arm64.tar.gz"
-      sha256 "3e40011d271831a141f433fedd8571dc45c1a9cea53ef94ff0aa7a37768d6d9f"
+      url "https://github.com/semaphoreci/agent/releases/download/v2.8.0/agent_Darwin_arm64.tar.gz"
+      sha256 "75d3539ae0f32c9b639b1f9051358f23d4aa78c88ec3ad851e4ce887d1259295"
 
       define_method(:install) do
         bin.install "agent"
@@ -28,22 +28,22 @@ class Agent < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/semaphoreci/agent/releases/download/v2.7.1/agent_Linux_x86_64.tar.gz"
-      sha256 "2650ea040b15807a467bb3d19ea9d328701ccd1297c98b1e031d209dd99855b1"
+      url "https://github.com/semaphoreci/agent/releases/download/v2.8.0/agent_Linux_x86_64.tar.gz"
+      sha256 "3fb5d74729c7b2cafd4d0701621ac68c5de7427a32bbcfaf8da531be604a53b0"
       define_method(:install) do
         bin.install "agent"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/semaphoreci/agent/releases/download/v2.7.1/agent_Linux_armv6.tar.gz"
-      sha256 "abd6073490745be63b3babf648d7eed8fdc77296e43da5fb09951564c4bc7190"
+      url "https://github.com/semaphoreci/agent/releases/download/v2.8.0/agent_Linux_armv6.tar.gz"
+      sha256 "989bb507cc9802d6fdd77f37c01fa37e4ecdad81aa24b8940a2dc30aaa813acd"
       define_method(:install) do
         bin.install "agent"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/semaphoreci/agent/releases/download/v2.7.1/agent_Linux_arm64.tar.gz"
-      sha256 "c6f37f0a77a73a8d5494dca4f80fd0361350c3a3783ef6536f7358b565bd0c22"
+      url "https://github.com/semaphoreci/agent/releases/download/v2.8.0/agent_Linux_arm64.tar.gz"
+      sha256 "e53d37bd28dbf1e146a5f3a4a79df6cc310d6ef65168e8c0af789d547d9bf86e"
       define_method(:install) do
         bin.install "agent"
       end
